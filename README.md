@@ -15,6 +15,7 @@ Tables include:
 - Departments
 - Employee_Details
 - Salaries
+- Attendance
 
 ## Key SQL Concepts Covered
 - Database and Table Creation
